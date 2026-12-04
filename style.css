@@ -352,3 +352,14 @@ tbody tr:hover { background: #2a3555; }
 .arc-list { list-style: none; counter-reset: arc; margin: 0; display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,300px),1fr)); gap: 12px; }
 .arc-list li { counter-increment: arc; display: flex; align-items: center; gap: 12px; padding: 16px 14px; background: var(--panel); border: 2px solid var(--line); box-shadow: 3px 3px var(--shadow); color: var(--ink); }
 .arc-list li::before { content: counter(arc,decimal-leading-zero); flex: none; display: grid; place-items: center; width: 38px; height: 38px; background: var(--panel-light); color: var(--gold); border: 1px solid var(--line); font: bold 1rem var(--pixel-font); }
+
+/* Formulário com moldura e campos do tema arcade. */
+form { max-width: 680px; margin: 0 auto; padding: clamp(16px,4vw,30px); background: var(--panel); border: 2px solid var(--line); border-radius: 0; box-shadow: 5px 5px var(--shadow); }
+form > p:first-child { padding: 12px; border-left: 3px solid var(--cyan); background: var(--bg); color: var(--muted); font-size: .9rem; }
+label { font-weight: 650; color: var(--ink); }
+input, select, textarea { border: 2px solid var(--line); border-radius: 0; background: var(--bg); color: var(--ink); font: inherit; min-height: 44px; }
+input::placeholder, textarea::placeholder { color: #a8b1d0; }
+button { width: 100%; min-height: 48px; border: 2px solid var(--ink); border-radius: 0; background: var(--gold); color: var(--bg); box-shadow: 4px 4px var(--shadow); font-size: .95rem; }
+button:hover { background: var(--cyan); }
+button:active { transform: translate(2px,2px); box-shadow: 2px 2px var(--shadow); }
+#status-recomendacao:not(:empty) { margin-top: 18px; padding: 12px; color: var(--cyan); background: var(--bg); border: 1px solid var(--cyan); }
