@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" shape-rendering="crispEdges">
+<title>Paisagem original em pixel art inspirada em anime</title>
+<path fill="#10152c" d="M0 0h320v180H0z"/>
+<path fill="#202447" d="M0 28h320v152H0z"/><path fill="#34305a" d="M0 56h320v124H0z"/><path fill="#59365f" d="M0 83h320v97H0z"/><path fill="#a45771" d="M0 110h320v70H0z"/><path fill="#d48079" d="M0 126h320v54H0z"/>
+<g fill="#f9d9ab"><path d="M31 20h2v2h-2zM77 15h2v2h-2zM132 36h2v2h-2zM177 12h2v2h-2zM280 21h2v2h-2zM303 55h2v2h-2zM106 9h1v1h-1zM15 49h1v1h-1zM158 57h1v1h-1z"/><path d="M210 30h24v4h8v8h4v24h-4v8h-8v4h-24v-4h-8v-8h-4V42h4v-8h8z"/></g>
+<g fill="#f5b58e"><path d="M199 54h47v4h-47zM203 66h39v3h-39z"/></g>
+<g fill="#443853"><path d="M0 104h13v-6h16V91h17v-7h12v-9h10v8h12v9h13v10h16v7h18v8h20v13H0z"/><path d="M108 130v-12h14v-8h12v-7h10v-8h10v-9h11v9h11v8h14v7h12v8h16v12z"/><path d="M212 130v-12h12v-10h11V96h11V85h12V74h10v11h12v12h12v12h15v9h13v12z"/></g>
+<g fill="#283049"><path d="M0 120h21v-6h18v7h16v5h13v-8h14v8h20v9h22v-7h23v-4h16v9h22v-9h19v7h24v-12h19v7h23v-10h14v-7h12v10h14v61H0z"/></g>
+<g fill="#19243a"><path d="M0 144h35v-8h34v9h23v-6h25v9h42v-8h29v6h24v-9h33v6h29v-8h46v45H0z"/></g>
+<path fill="#141b2c" d="M0 164h48v-7h45v7h36v-6h38v7h31v-6h45v-9h77v30H0z"/>
+<g fill="#100f20"><path d="M255 147h-8v-4h5v-8h3v-9h4v-11h-4v-10h-5v-10h5v-8h4v-9h4v5h4V72h4v11h8v-5h4v11h5v9h-4v12h-6v7h4v15h4v10h5v6h-9l-5-9h-6v9h-9l-4-9z"/><path d="M285 115l-2-3 21-37 3 2-19 40z"/><path d="M0 177h320v3H0z"/></g>
+<path fill="#d47891" d="M253 109h12v3h-8v4h-14v-3h10z"/>
+<g fill="#e1a59b"><path d="M18 149h2v2h-2zM33 152h2v2h-2zM111 142h2v2h-2zM202 150h2v2h-2z"/></g>
+</svg>

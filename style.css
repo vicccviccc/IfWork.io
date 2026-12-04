@@ -279,3 +279,12 @@ body {
 }
 ::selection { background: var(--gold); color: var(--bg); }
 h1, h2, h3, nav, button, .anime-info a { font-family: var(--pixel-font); }
+
+/* Cenário original, leve e sem depender de wallpaper externo. */
+body {
+    background-image: linear-gradient(rgba(16,18,36,.82), rgba(16,18,36,.96)), url("assets/anime-pixel.svg");
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
