@@ -368,3 +368,8 @@ button:active { transform: translate(2px,2px); box-shadow: 2px 2px var(--shadow)
 .goku-link { bottom: max(14px,env(safe-area-inset-bottom)); right: max(14px,env(safe-area-inset-right)); display: block; padding: 4px; border: 2px solid var(--gold); background: var(--panel); box-shadow: 4px 4px var(--shadow); }
 .goku-link img { display: block; width: 52px; height: 52px; border-radius: 0; object-fit: cover; }
 .goku-link:hover { border-color: var(--cyan); }
+
+/* Encerramento com visual de créditos de jogo. */
+footer { margin-top: 0; padding: 30px max(5%,76px) 34px; background: #14192e; border-top: 3px solid var(--line); color: var(--muted); font-size: .88rem; }
+.footer-title { font: bold .93rem var(--pixel-font); color: var(--gold); letter-spacing: .08em; margin-bottom: 8px; }
+footer a { display: inline-block; color: var(--cyan); margin-top: 12px; text-underline-offset: 3px; }
