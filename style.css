@@ -255,3 +255,27 @@ footer{
     .anime-card, .goku-link img { transition: none; }
     .anime-card:hover, .goku-link img:hover { transform: none; }
 }
+
+/* Paleta do tema arcade. */
+:root {
+    color-scheme: dark;
+    --bg: #101224;
+    --panel: #1a2039;
+    --panel-light: #252e4d;
+    --line: #49567a;
+    --ink: #f8f5ff;
+    --muted: #c5cbe2;
+    --gold: #ffd477;
+    --pink: #ff91b6;
+    --cyan: #83e5e6;
+    --shadow: #090b17;
+    --pixel-font: "Courier New", monospace;
+}
+body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, Arial, sans-serif;
+    line-height: 1.65;
+}
+::selection { background: var(--gold); color: var(--bg); }
+h1, h2, h3, nav, button, .anime-info a { font-family: var(--pixel-font); }
