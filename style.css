@@ -363,3 +363,8 @@ button { width: 100%; min-height: 48px; border: 2px solid var(--ink); border-rad
 button:hover { background: var(--cyan); }
 button:active { transform: translate(2px,2px); box-shadow: 2px 2px var(--shadow); }
 #status-recomendacao:not(:empty) { margin-top: 18px; padding: 12px; color: var(--cyan); background: var(--bg); border: 1px solid var(--cyan); }
+
+/* Atalho do Goku com moldura pixelada. */
+.goku-link { bottom: max(14px,env(safe-area-inset-bottom)); right: max(14px,env(safe-area-inset-right)); display: block; padding: 4px; border: 2px solid var(--gold); background: var(--panel); box-shadow: 4px 4px var(--shadow); }
+.goku-link img { display: block; width: 52px; height: 52px; border-radius: 0; object-fit: cover; }
+.goku-link:hover { border-color: var(--cyan); }
