@@ -314,3 +314,10 @@ header p { width: min(100%,36rem); margin: 0; color: var(--muted); }
 nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; padding: 12px 5%; background: #14192e; border-bottom: 2px solid var(--line); box-shadow: 0 4px var(--shadow); }
 nav a { margin: 0; padding: 8px 15px; border: 2px solid transparent; color: var(--muted); font-size: .9rem; }
 nav a:hover, nav a:focus-visible { color: var(--gold); background: var(--panel-light); border-color: var(--line); }
+
+/* As seções lembram capítulos de um jogo. */
+main { width: min(90%,1200px); padding: 48px 0 12px; }
+section { margin-bottom: 66px; scroll-margin-top: 20px; }
+.section-title { margin-bottom: 24px; padding: 0 0 13px; border-bottom: 2px solid var(--line); }
+.section-kicker { display: block; font: bold .73rem var(--pixel-font); color: var(--cyan); letter-spacing: .13em; margin-bottom: 6px; }
+section h2 { border: 0; padding: 0; margin: 0; color: var(--gold); font-size: clamp(1.35rem,3vw,2rem); line-height: 1.2; }
