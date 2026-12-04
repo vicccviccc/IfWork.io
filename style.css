@@ -335,3 +335,15 @@ section h2 { border: 0; padding: 0; margin: 0; color: var(--gold); font-size: cl
 .anime-info a { display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: auto; padding: 8px 12px; border: 2px solid var(--gold); border-radius: 0; color: var(--gold); background: transparent; font-size: .85rem; box-shadow: 3px 3px var(--shadow); }
 .anime-info a:hover, .anime-info a:focus-visible { background: var(--gold); color: var(--bg); }
 .anime-info a:active, .hero-action:active { box-shadow: 1px 1px var(--shadow); transform: translate(2px,2px); }
+
+/* Tabela com visual de ficha de personagem. */
+.tabela-scroll { border: 2px solid var(--line); background: var(--panel); box-shadow: 5px 5px var(--shadow); scrollbar-color: var(--line) var(--bg); }
+.tabela-scroll table { margin: 0; min-width: 850px; background: var(--panel); font-size: .88rem; }
+caption { padding: 12px 16px; text-align: left; color: var(--muted); background: var(--bg); font-family: var(--pixel-font); }
+th, td { border: 1px solid var(--line); padding: 13px 10px; }
+th { background: var(--panel-light); color: var(--gold); font-family: var(--pixel-font); }
+tbody tr:nth-child(even) { background: #1e2640; }
+tbody tr:hover { background: #2a3555; }
+.anime-status { display: inline-block; white-space: nowrap; padding: 4px 6px; border: 1px solid currentColor; font-size: .75rem; }
+.ongoing { color: var(--gold); }
+.finished { color: var(--cyan); }
