@@ -17,3 +17,15 @@ header p {animation:arcade-entrada .55s ease-out .28s both;}
 header h1 span {text-shadow:4px 4px var(--shadow),0 0 26px #ffd47733;}
 .hero-label::after {content:"";display:inline-block;width:8px;height:12px;vertical-align:-1px;background:var(--cyan);margin-left:9px;animation:terminal-cursor 1s steps(2,end) 4;}
 @keyframes terminal-cursor {50%{opacity:0;}}
+
+/* Pequenos fragmentos de luz no cenário, sem imagem ou biblioteca extra. */
+.pixel-atmosfera {position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;}
+.pixel-atmosfera span {position:absolute;width:4px;height:4px;background:var(--gold);box-shadow:0 0 8px #ffd477aa;opacity:.55;animation:pixel-voo 7s steps(28,end) infinite alternate;}
+.pixel-atmosfera span:nth-child(1){left:53%;top:32%;animation-delay:-1s;}
+.pixel-atmosfera span:nth-child(2){left:70%;top:16%;animation-delay:-4s;background:var(--cyan);}
+.pixel-atmosfera span:nth-child(3){left:91%;top:38%;animation-delay:-2s;}
+.pixel-atmosfera span:nth-child(4){left:84%;top:68%;animation-delay:-5s;background:var(--pink);}
+.pixel-atmosfera span:nth-child(5){left:61%;top:79%;animation-delay:-3s;}
+.pixel-atmosfera span:nth-child(6){left:96%;top:12%;animation-delay:-6s;background:var(--cyan);}
+@keyframes pixel-voo {from{translate:0 12px;opacity:.2;}to{translate:-22px -35px;opacity:.85;}}
+@media(max-width:700px){.pixel-atmosfera span:nth-child(-n+2){display:none;}}
