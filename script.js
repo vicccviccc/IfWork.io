@@ -24,3 +24,17 @@ controle.addEventListener('click', () => {
 });
 preferencia.addEventListener('change', atualizarMovimento);
 atualizarMovimento();
+
+// Os elementos entram em sequência ao aparecer na tela. Sem JS, continuam visíveis.
+if ('IntersectionObserver' in window) {
+    const entrada = new IntersectionObserver((registros) => {
+        registros.forEach(registro => {
+            if (!registro.isIntersecting) return;
+            if (!document.documentElement.classList.contains('motion-off')) {
+                registro.target.classList.add('revelado');
+            }
+            entrada.unobserve(registro.target);
+        });
+    }, {threshold:0.12});
+    document.querySelectorAll('.section-title, .anime-card, .tabela-scroll, .arc-list li, #form-recomendacao').forEach((elemento) => entrada.observe(elemento));
+}
