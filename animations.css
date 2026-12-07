@@ -1,0 +1,9 @@
+/* Efeitos do tema arcade. Separados para facilitar a manutenção. */
+.hero-controls {display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:25px;}
+.hero-controls .hero-action {margin:0;}
+.motion-toggle {width:auto;margin:0;min-height:44px;padding:8px 12px;background:var(--panel);color:var(--muted);border:1px solid var(--line);box-shadow:none;font:700 .76rem var(--pixel-font);}
+.motion-toggle:hover,.motion-toggle[aria-pressed=true] {background:var(--panel-light);color:var(--cyan);}
+.motion-toggle[hidden] {display:none;}
+.motion-toggle:disabled {cursor:default;}
+.motion-off *, .motion-off *::before, .motion-off *::after {animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+.motion-off .anime-card:hover,.motion-off .anime-card:focus-within,.motion-off .goku-link img:hover {transform:none;}

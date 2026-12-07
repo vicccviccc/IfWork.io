@@ -10,6 +10,7 @@
     <title>Catálogo de Animes</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
 
 </head>
 
@@ -25,7 +26,10 @@
             Um catálogo pessoal com alguns dos meus animes favoritos.
         </p>
 
-        <a class="hero-action" href="#catalogo">▶ Explorar catálogo</a>
+        <div class="hero-controls">
+            <a class="hero-action" href="#catalogo">▶ Explorar catálogo</a>
+            <button class="motion-toggle" type="button" aria-pressed="false" hidden>Pausar animações</button>
+        </div>
     </header>
 
     <nav aria-label="Seções do catálogo">
@@ -410,13 +414,7 @@
         alt="" width="60" height="60" decoding="async">
 
     </a>
-    <script>
-        document.getElementById('form-recomendacao').addEventListener('submit', function(evento) {
-            evento.preventDefault();
-            document.getElementById('status-recomendacao').textContent =
-                'Campos validados! Esta demonstração não envia seus dados.';
-        });
-    </script>
+    <script src="script.js" defer></script>
 </body>
 
 </html>
