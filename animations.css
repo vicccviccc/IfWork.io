@@ -57,3 +57,10 @@ section {scroll-margin-top:90px;}
     .anime-card:hover::after {animation:brilho-card .65s ease-out both;}
 }
 .anime-card:focus-within {box-shadow:5px 5px var(--shadow),0 0 0 1px var(--gold);}
+
+/* Botões com resposta visual de console antigo. */
+.hero-action,.anime-info a,#form-recomendacao button {transition:background-color .16s,color .16s,box-shadow .16s,transform .12s;}
+.hero-action:hover,.hero-action:focus-visible {box-shadow:4px 4px var(--shadow),0 0 18px #83e5e633;}
+.anime-info a:hover,.anime-info a:focus-visible {box-shadow:3px 3px var(--shadow),0 0 12px #ffd47733;}
+.hero-action:active,.anime-info a:active,#form-recomendacao button:active {transform:translate(2px,2px);box-shadow:1px 1px var(--shadow);}
+.hero-action:focus-visible,.anime-info a:focus-visible {outline-offset:3px;}
