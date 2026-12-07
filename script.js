@@ -1,7 +1,11 @@
 document.getElementById('form-recomendacao').addEventListener('submit', function(evento) {
             evento.preventDefault();
-            document.getElementById('status-recomendacao').textContent =
-                'Campos validados! Esta demonstração não envia seus dados.';
+            const status = document.getElementById('status-recomendacao');
+            status.textContent = 'Campos validados! Esta demonstração não envia seus dados.';
+            status.classList.remove('recomendacao-ok');
+            // Reinicia o efeito mesmo se o formulário for testado novamente.
+            void status.offsetWidth;
+            status.classList.add('recomendacao-ok');
         });
 
 // O visitante pode desativar as animações, sem mudar o conteúdo do site.

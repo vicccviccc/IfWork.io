@@ -76,3 +76,10 @@ tbody tr:hover td {background:#293652;}
 }
 .anime-status::before {content:"";display:inline-block;width:6px;height:6px;margin-right:7px;background:currentColor;vertical-align:2px;}
 .anime-status.ongoing::before {box-shadow:0 0 8px #ffd47788;}
+
+/* Feedback dos campos e confirmação local do formulário. */
+#form-recomendacao input,#form-recomendacao select,#form-recomendacao textarea {transition:border-color .2s,box-shadow .2s;}
+#form-recomendacao :is(input,select,textarea):focus {border-color:var(--cyan);box-shadow:0 0 0 3px #83e5e620;}
+@keyframes confirmar-recomendacao {from{opacity:.3;translate:0 6px;}to{opacity:1;translate:0 0;}}
+.recomendacao-ok {animation:confirmar-recomendacao .4s ease-out both;}
+#status-recomendacao.recomendacao-ok::before {content:"✓ ";font-weight:bold;}
