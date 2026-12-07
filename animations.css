@@ -7,3 +7,13 @@
 .motion-toggle:disabled {cursor:default;}
 .motion-off *, .motion-off *::before, .motion-off *::after {animation:none!important;transition:none!important;scroll-behavior:auto!important;}
 .motion-off .anime-card:hover,.motion-off .anime-card:focus-within,.motion-off .goku-link img:hover {transform:none;}
+
+/* Entrada da tela inicial, como a abertura de um jogo. */
+@keyframes arcade-entrada {from{opacity:0;translate:0 14px;}to{opacity:1;translate:0 0;}}
+header .hero-label {animation:arcade-entrada .45s ease-out both;}
+header h1 {animation:arcade-entrada .65s ease-out .12s both;}
+header p {animation:arcade-entrada .55s ease-out .28s both;}
+.hero-controls {animation:arcade-entrada .55s ease-out .4s both;}
+header h1 span {text-shadow:4px 4px var(--shadow),0 0 26px #ffd47733;}
+.hero-label::after {content:"";display:inline-block;width:8px;height:12px;vertical-align:-1px;background:var(--cyan);margin-left:9px;animation:terminal-cursor 1s steps(2,end) 4;}
+@keyframes terminal-cursor {50%{opacity:0;}}
