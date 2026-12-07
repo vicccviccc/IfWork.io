@@ -45,3 +45,15 @@ nav a[aria-current=location] {color:var(--gold);background:var(--panel-light);bo
 .scroll-hud span {display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--cyan),var(--gold));transform:scaleX(0);transform-origin:left;}
 section {scroll-margin-top:90px;}
 @media(max-width:700px){section{scroll-margin-top:132px;}}
+
+/* Brilho diagonal e ampliação discreta das capas ao selecionar um card. */
+.anime-card {position:relative;isolation:isolate;transition:transform .22s ease,border-color .22s,box-shadow .22s;}
+.anime-card img {transition:filter .3s ease,scale .35s ease;transform-origin:center;}
+.anime-card::after {content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(115deg,transparent 30%,#83e5e626 48%,transparent 66%);transform:translateX(-120%);}
+@keyframes brilho-card {from{transform:translateX(-120%);}to{transform:translateX(120%);}}
+@media(hover:hover) and (pointer:fine) {
+    .anime-card:hover {transform:translateY(-5px);box-shadow:5px 8px var(--shadow),0 0 22px #83e5e626;}
+    .anime-card:hover img {scale:1.025;filter:saturate(1.12);}
+    .anime-card:hover::after {animation:brilho-card .65s ease-out both;}
+}
+.anime-card:focus-within {box-shadow:5px 5px var(--shadow),0 0 0 1px var(--gold);}
