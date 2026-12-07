@@ -64,3 +64,15 @@ section {scroll-margin-top:90px;}
 .anime-info a:hover,.anime-info a:focus-visible {box-shadow:3px 3px var(--shadow),0 0 12px #ffd47733;}
 .hero-action:active,.anime-info a:active,#form-recomendacao button:active {transform:translate(2px,2px);box-shadow:1px 1px var(--shadow);}
 .hero-action:focus-visible,.anime-info a:focus-visible {outline-offset:3px;}
+
+/* Interações da ficha técnica e do ranking de arcos. */
+tbody td {transition:background-color .18s;}
+tbody tr:hover td {background:#293652;}
+.arc-list li {transition:background-color .2s,border-color .2s,transform .2s;}
+.arc-list li::before {transition:background-color .2s,color .2s;}
+@media(hover:hover) and (pointer:fine) {
+    .arc-list li:hover {transform:translateX(4px);border-color:var(--gold);background:var(--panel-light);}
+    .arc-list li:hover::before {background:var(--gold);color:var(--bg);}
+}
+.anime-status::before {content:"";display:inline-block;width:6px;height:6px;margin-right:7px;background:currentColor;vertical-align:2px;}
+.anime-status.ongoing::before {box-shadow:0 0 8px #ffd47788;}
