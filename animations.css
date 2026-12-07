@@ -35,3 +35,13 @@ header h1 span {text-shadow:4px 4px var(--shadow),0 0 26px #ffd47733;}
 .revelado {animation:revelar-pixel .55s cubic-bezier(.2,.7,.3,1) both;}
 .anime-card.revelado:nth-child(3n+2),.arc-list li.revelado:nth-child(even){animation-delay:65ms;}
 .anime-card.revelado:nth-child(3n){animation-delay:130ms;}
+
+/* Menu fixo e barra de progresso, como a HUD de um jogo. */
+html {scroll-behavior:smooth;}
+nav {position:sticky;top:0;z-index:50;}
+nav a {transition:background-color .18s,color .18s,border-color .18s;}
+nav a[aria-current=location] {color:var(--gold);background:var(--panel-light);border-color:var(--gold);}
+.scroll-hud {position:fixed;inset:0 0 auto;z-index:51;height:3px;background:var(--shadow);pointer-events:none;}
+.scroll-hud span {display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--cyan),var(--gold));transform:scaleX(0);transform-origin:left;}
+section {scroll-margin-top:90px;}
+@media(max-width:700px){section{scroll-margin-top:132px;}}
