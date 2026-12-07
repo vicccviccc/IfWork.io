@@ -17,7 +17,7 @@ function atualizarMovimento() {
     const reduzir = pausado || preferencia.matches;
     document.documentElement.classList.toggle('motion-off', reduzir);
     controle.setAttribute('aria-pressed', String(reduzir));
-    controle.textContent = reduzir ? 'Animações pausadas' : 'Pausar animações';
+    controle.textContent = preferencia.matches ? 'Movimento reduzido' : reduzir ? 'Retomar animações' : 'Pausar animações';
     controle.disabled = preferencia.matches;
 }
 controle.hidden = false;

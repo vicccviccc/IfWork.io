@@ -83,3 +83,22 @@ tbody tr:hover td {background:#293652;}
 @keyframes confirmar-recomendacao {from{opacity:.3;translate:0 6px;}to{opacity:1;translate:0 0;}}
 .recomendacao-ok {animation:confirmar-recomendacao .4s ease-out both;}
 #status-recomendacao.recomendacao-ok::before {content:"✓ ";font-weight:bold;}
+
+/* Atalho do Goku: aura suave ao interagir, sem encobrir o conteúdo. */
+.goku-link {transition:box-shadow .2s,border-color .2s,transform .2s;}
+@media(hover:hover) and (pointer:fine) {
+    .goku-link:hover {transform:translateY(-4px);box-shadow:4px 4px var(--shadow),0 0 20px #ffd47766;}
+}
+.goku-link:focus-visible {box-shadow:0 0 20px #83e5e655;}
+footer a {transition:color .18s;}
+footer a:hover {color:var(--gold);}
+#conteudo {scroll-margin-top:90px;}
+@media(max-width:700px){#conteudo{scroll-margin-top:132px;}.hero-controls{gap:10px;}.motion-toggle{min-height:44px;}}
+/* Todas as transformações decorativas respeitam a preferência de movimento. */
+.motion-off .anime-card:hover img,.motion-off .anime-card:focus-within img {scale:1;filter:none;}
+.motion-off .arc-list li:hover,.motion-off .goku-link:hover,.motion-off .hero-action:active,.motion-off .anime-info a:active,.motion-off #form-recomendacao button:active {transform:none;}
+html.motion-off {scroll-behavior:auto!important;}
+@media(prefers-reduced-motion:reduce){
+    .anime-card:hover img,.anime-card:focus-within img{scale:1;filter:none;}
+    .arc-list li:hover,.goku-link:hover,.hero-action:active,.anime-info a:active,#form-recomendacao button:active{transform:none;}
+}
