@@ -17,3 +17,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 
 ## Layout
 - [ ] Testar a página em uma largura de 360 px.
+- [ ] Testar o layout em uma largura de 1366 px.
