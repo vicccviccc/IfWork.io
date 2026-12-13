@@ -26,3 +26,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 
 ## Efeitos visuais
 - [ ] Conferir a entrada estilo RPG e o acesso ao conteúdo.
+- [ ] Rolar a página e conferir as animações e o HUD de progresso.
