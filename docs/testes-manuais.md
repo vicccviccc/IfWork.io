@@ -14,3 +14,6 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 
 ## Formulário
 - [ ] Preencher a recomendação e verificar o comportamento demonstrativo, sem envio de dados.
+
+## Layout
+- [ ] Testar a página em uma largura de 360 px.
