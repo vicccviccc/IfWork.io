@@ -9,3 +9,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Conferir se as capas dos animes carregam com internet.
 - [ ] Verificar se títulos e descrições aparecem completos nos cards.
 - [ ] Abrir os links externos e conferir se apontam para as plataformas esperadas.
+- [ ] Conferir a leitura da tabela de informações dos animes.
