@@ -22,3 +22,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 ## Acessibilidade
 - [ ] Usar Tab e Shift+Tab para navegar pelos controles e verificar o foco.
 - [ ] Ativar a preferência de movimento reduzido do sistema e conferir os efeitos.
+- [ ] Alterar a opção de movimento do site, recarregar a página e conferir se a preferência permanece.
