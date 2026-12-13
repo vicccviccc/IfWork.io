@@ -1,0 +1,6 @@
+# Testes manuais
+
+Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda precisam ser executados.
+
+## Abertura
+- [ ] Abrir `index.html` no navegador e conferir se a página carrega.
