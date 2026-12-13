@@ -4,3 +4,6 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 
 ## Abertura
 - [ ] Abrir `index.html` no navegador e conferir se a página carrega.
+
+## Catálogo
+- [ ] Conferir se as capas dos animes carregam com internet.
