@@ -11,3 +11,6 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Abrir os links externos e conferir se apontam para as plataformas esperadas.
 - [ ] Conferir a leitura da tabela de informações dos animes.
 - [ ] Conferir se a lista de arcos favoritos aparece corretamente.
+
+## Formulário
+- [ ] Preencher a recomendação e verificar o comportamento demonstrativo, sem envio de dados.
