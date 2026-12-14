@@ -38,3 +38,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Verificar se há rolagem horizontal indesejada em 320 px.
 - [ ] Conferir a organização dos cards em 768 px.
 - [ ] Alternar entre retrato e paisagem no celular.
+- [ ] Conferir a legibilidade dos textos sobre os fundos.
