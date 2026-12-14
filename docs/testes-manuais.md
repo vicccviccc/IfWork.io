@@ -33,3 +33,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 
 ## Testes complementares
 - [ ] Recarregar a página sem cache e conferir os recursos.
+- [ ] Desconectar a rede e observar quais recursos externos deixam de carregar.
