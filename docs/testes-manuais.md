@@ -35,3 +35,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Recarregar a página sem cache e conferir os recursos.
 - [ ] Desconectar a rede e observar quais recursos externos deixam de carregar.
 - [ ] Testar zoom de 200% e conferir a leitura.
+- [ ] Verificar se há rolagem horizontal indesejada em 320 px.
