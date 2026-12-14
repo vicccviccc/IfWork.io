@@ -40,3 +40,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Alternar entre retrato e paisagem no celular.
 - [ ] Conferir a legibilidade dos textos sobre os fundos.
 - [ ] Inspecionar os textos alternativos das imagens.
+- [ ] Verificar se os controles podem ser acionados com Enter ou Espaço.
