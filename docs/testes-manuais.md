@@ -41,3 +41,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Conferir a legibilidade dos textos sobre os fundos.
 - [ ] Inspecionar os textos alternativos das imagens.
 - [ ] Verificar se os controles podem ser acionados com Enter ou Espaço.
+- [ ] Testar o formulário sem preencher os campos.
