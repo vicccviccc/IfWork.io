@@ -30,3 +30,6 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 
 ## Verificação final
 - [ ] Abrir o console do navegador e verificar se aparecem erros de JavaScript durante os testes.
+
+## Testes complementares
+- [ ] Recarregar a página sem cache e conferir os recursos.
