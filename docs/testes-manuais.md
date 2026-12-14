@@ -44,3 +44,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Testar o formulário sem preencher os campos.
 - [ ] Testar uma recomendação com texto longo.
 - [ ] Conferir o comportamento ao recarregar durante a navegação.
+- [ ] Verificar se os links podem ser acessados pelo teclado.
