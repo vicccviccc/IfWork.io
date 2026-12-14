@@ -39,3 +39,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Conferir a organização dos cards em 768 px.
 - [ ] Alternar entre retrato e paisagem no celular.
 - [ ] Conferir a legibilidade dos textos sobre os fundos.
+- [ ] Inspecionar os textos alternativos das imagens.
