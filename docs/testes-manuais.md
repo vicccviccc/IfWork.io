@@ -45,3 +45,4 @@ Roteiro para conferir o catálogo depois de alterações. Os itens abaixo ainda 
 - [ ] Testar uma recomendação com texto longo.
 - [ ] Conferir o comportamento ao recarregar durante a navegação.
 - [ ] Verificar se os links podem ser acessados pelo teclado.
+- [ ] Simular uma conexão lenta nas ferramentas do navegador.
